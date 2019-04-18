@@ -111,6 +111,8 @@ On your **embedded robot computer**, install the packages you need for configura
 
 > `cd ~/pluto_ws/src`
 
+> `git clone https://github.com/lawrence-iviani/plutobot`
+
 > `git clone https://github.com/linorobot/lino_pid.git`
 
 > `git clone https://github.com/linorobot/lino_msgs.git`
@@ -120,18 +122,30 @@ On your **embedded robot computer**, install the packages you need for configura
 > `sudo apt-get install ros-$(rosversion -d)-teleop-twist-keyboard`
 
 
-### Compile the Dependecies
+### Compile the Robot
 
 > `cd .. && catkin_make`
 
+Quick check, try to run 
 
-### Clone & Compile Pluto
+running 
 
-> `cd ~/pluto_ws/src`
+> `roslaunch plutobot minimal.launch`
 
-> `git clone https://github.com/lawrence-iviani/plutobot`
+you should see start with something like this.
 
-> `cd .. && catkin_make`
+> ubuntu@ubiquityrobot:~/pluto_ws/src/plutobot$ roslaunch plutobot minimal.launch
+
+> ... logging to /home/ubuntu/.ros/log/6ffd12dc-d0dc-11e5-8188-b827eb8dbecd/roslaunch-ubiquityrobot-4695.log
+
+> Checking log directory for disk usage. This may take awhile.
+
+> Press Ctrl-C to interrupt
+
+> Done checking log file disk usage. Usage is <1GB.
+
+**Great! The installation was successful!**
+
 
 **Note**
 For Raspberry Pis 2 it is recommended to have a swap file to prevent the initial build from failing. You can disable this once the installation is done.
