@@ -1,3 +1,4 @@
+
 # Install embedded system
 ## Linux Distribution
 This remarkable company of robots [Ubiquity Robotics](https://ubiquityrobotics.com/) distributes an interesting pair of images for development (Virtualbox & Raspberry)  image based on Ubuntu for Pi and ROS preinstalled.
@@ -5,17 +6,42 @@ This remarkable company of robots [Ubiquity Robotics](https://ubiquityrobotics.c
 
 ## Embedded image
 * https://downloads.ubiquityrobotics.com/pi.html 
-* https://cdn.ubiquityrobotics.net/2018-11-15-ubiquity-xenial-lxde-raspberry-pi.img.xz 
-* Later versions probably could be used
+* https://ubiquity-pi-image.sfo2.cdn.digitaloceanspaces.com/2019-02-19-ubiquity-xenial-lxde-raspberry-pi.img.xz but later versions probably could be used 
+* Create SD card, any system can be used. Here an example https://www.balena.io/etcher/ 
+The Raspberry is ready to boot!
+
 
 ## Virtual Box Image
-At today, latest is  workstation-1.0.1 	
-
+* At today, latest is  workstation-1.0.1 
 https://downloads.ubiquityrobotics.com/vm.html
+* Run the VM, on windows follow instructions in [Virtual Box](https://www.virtualbox.org/) with the ubiquity image
 
-# Wifi and Login
+
+## User and password
+### Wifi and Login
 * user : ubuntu
 * Pwd : ubuntu
+
+### Tools
+Some tools that can be used in the next steps to login etc.
+
+**Putty**
+Common Terminal multi-protocol
+
+https://www.putty.org/ 
+
+
+**Xserver **on windows, useful to use the own pc to open window (needed to connect any graphic window to the development pc) https://sourceforge.net/projects/vcxsrv/ 
+
+![Activate in connection->SSH->X11->enable X11 forwarding](https://lh4.googleusercontent.com/KgJAItrpkq6t0yP7D2zV1L9qo46RW7TKkLO1bzpEs-vHr4O650mzx9ABjgrkMGT3m6NvXItQp2lHbAzGlHkzqURjCGcdJiLGGZpgm0o)
+
+Remember in your putty session use X11 Forwarding to visualize on your pc.
+
+**WinSCP**
+To transfer/edit file / from like in a file system (filezilla like)
+https://winscp.net/eng/download.php 
+
+
 
 # Install development system
 
