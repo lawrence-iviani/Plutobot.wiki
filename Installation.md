@@ -25,6 +25,12 @@ https://downloads.ubiquityrobotics.com/vm.html
 ### Tools
 Some tools that can be used in the next steps to login etc.
 
+**IP Scanner**
+
+This can be a good friend to found the Pi the first time
+
+https://www.advanced-ip-scanner.com/
+
 **Putty**
 
 Common Terminal multi-protocol
