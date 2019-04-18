@@ -5,6 +5,7 @@ https://github.com/lawrence-iviani/Plutobot/wiki/Installation
 
 # Configuration
 https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network
+https://github.com/lawrence-iviani/Plutobot/wiki/Configure-Sensors
 
 # KB
 
