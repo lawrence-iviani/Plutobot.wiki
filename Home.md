@@ -7,5 +7,3 @@ https://github.com/lawrence-iviani/Plutobot/wiki/Installation
 
 ## Control System
 Based on [Linorobot](https://linorobot.org/ )
-
-https://github.com/linorobot/linorobot/wiki/1.-Getting-Started 
