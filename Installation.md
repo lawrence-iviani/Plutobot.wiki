@@ -65,15 +65,18 @@ On your **embedded robot computer**, install the packages you need for configura
 
 > `sudo apt-get install ros-$(rosversion -d)-teleop-twist-keyboard`
 
+
+### Compile the code 
+
 > `cd .. && catkin_make`
 
-
-***
 **Note**
-For Raspberry Pis it is recommended to have a swap file to prevent the initial build from failing. You can disable this once the installation is done.
+For Raspberry Pis 2 it is recommended to have a swap file to prevent the initial build from failing. You can disable this once the installation is done.
 
 > `sudo apt-get install dphys-swapfile`
 
+
+# Appendix
 
 Change Installation configuration (see 1.3 in https://github.com/linorobot/linorobot/wiki/1.-Getting-Started )
 Run the install file where:
