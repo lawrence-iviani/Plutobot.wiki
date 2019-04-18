@@ -26,18 +26,25 @@ https://downloads.ubiquityrobotics.com/vm.html
 Some tools that can be used in the next steps to login etc.
 
 **Putty**
+
 Common Terminal multi-protocol
 
 https://www.putty.org/ 
 
 
-**Xserver **on windows, useful to use the own pc to open window (needed to connect any graphic window to the development pc) https://sourceforge.net/projects/vcxsrv/ 
+**Xserver** 
+
+on windows, useful to use the own pc to open window (needed to connect any graphic window to the development pc) https://sourceforge.net/projects/vcxsrv/ 
 
 ![Activate in connection->SSH->X11->enable X11 forwarding](https://lh4.googleusercontent.com/KgJAItrpkq6t0yP7D2zV1L9qo46RW7TKkLO1bzpEs-vHr4O650mzx9ABjgrkMGT3m6NvXItQp2lHbAzGlHkzqURjCGcdJiLGGZpgm0o)
 
 Remember in your putty session use X11 Forwarding to visualize on your pc.
 
+
+
+
 **WinSCP**
+
 To transfer/edit file / from like in a file system (filezilla like)
 https://winscp.net/eng/download.php 
 
