@@ -1,6 +1,6 @@
 # Install embedded system
 ## Linux Distribution
-This remarkable company of robots [Ubiquity Robotics](https://ubiquityrobotics.com/) distributes an interesting pair of images for development (Virtualbox & Raspberry)
+This remarkable company of robots [Ubiquity Robotics](https://ubiquityrobotics.com/) distributes an interesting pair of images for development (Virtualbox & Raspberry)  image based on Ubuntu for Pi and ROS preinstalled.
 
 
 ## Embedded image
@@ -13,39 +13,72 @@ At today, latest is  workstation-1.0.1
 https://downloads.ubiquityrobotics.com/vm.html
 
 # Wifi and Login
-user : ubuntu
-Pwd : ubuntu
+* user : ubuntu
+* Pwd : ubuntu
 
 # Install development system
-1.3 Linorobot Installation
 
-SSH to your **embedded robot computer** and clone the install package:
+## Embedded System 
 
-cd
-git clone https://github.com/lawrence-iviani/Plutobot
-cd lino_install
+SSH to your **embedded robot computer** and follow the instructions.
 
+The system is configured as 2WD, Lidar not yet configured. If you want to change follow
+
+### Create Workspace
+After ROS installation, create and configure your ROS environment.
+
+    [Creating a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+
+
+ROS needs to know which catkin workspace you want to use to find the right packages and dependencies. It would be convenient to automate this every time you open a new terminal.
+**Workspace used in this project: ** _pluto_ws_
+
+> `echo "source ~/pluto_ws/devel/setup.bash" >> ~/.bashrc`
+
+> `source ~/.bashrc`
+
+
+### Install Pluto robot code
+
+On your **embedded robot computer**, install the packages you need for configuration and visualization:
+
+> `cd`
+
+> `git clone https://github.com/lawrence-iviani/Plutobot`
+
+> `cd lino_install`
+
+### Install Lino dependencies 
+
+On your **embedded robot computer**, install the packages you need for configuration and visualization:
+
+
+> `cd ~/pluto_ws/src`
+
+> `git clone https://github.com/linorobot/lino_pid.git`
+
+> `git clone https://github.com/linorobot/lino_msgs.git`
+
+> `git clone https://github.com/linorobot/lino_visualize.git`
+
+> `sudo apt-get install ros-$(rosversion -d)-teleop-twist-keyboard`
+
+> `cd .. && catkin_make`
+
+
+***
+**Note**
 For Raspberry Pis it is recommended to have a swap file to prevent the initial build from failing. You can disable this once the installation is done.
 
-sudo apt-get install dphys-swapfile
+> `sudo apt-get install dphys-swapfile`
 
 
-On your development computer, install the packages you need for configuration and visualization:
-
-cd ~/catkin_ws/src
-git clone https://github.com/linorobot/lino_pid.git
-git clone https://github.com/linorobot/lino_msgs.git
-git clone https://github.com/linorobot/lino_visualize.git
-sudo apt-get install ros-$(rosversion -d)-teleop-twist-keyboard
-cd .. && catkin_make
-
-
------------------------------------------------------------
+Change Installation configuration (see 1.3 in https://github.com/linorobot/linorobot/wiki/1.-Getting-Started )
 Run the install file where:
 
-base = 2wd, 4wd, ackermann, mecanum
+base = 2wd
 
-sensor = xv11, rplidar, ydlidar, hokuyo, kinect, realsense
+sensor = xv11e
 
 ./install base sensor
 
