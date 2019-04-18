@@ -73,11 +73,17 @@ If interested in details, have a look to:
 
 ROS needs to know which catkin workspace you want to use to find the right packages and dependencies. It would be convenient to automate this every time you open a new terminal your **embedded robot computer**.
 
+Remove original workspace from ROS
+
+> `rm -rf ~/catkin_ws`
+
 Please note: **Workspace used in this project:** _pluto_ws_
+
+Then create the new workspace 
 
 > `mkdir -p ~/pluto_ws/src`
 
-> `cd ~/pluto_ws/`
+> `cd ~/pluto_ws/` 
 
 > `catkin_make`
 
@@ -89,9 +95,9 @@ Check the process was successful by printing an environment variable
 
 `echo $ROS_PACKAGE_PATH`
 
-Something similar should appear
+Something similar should appear (there must be no more reference to catkin_ws
 
-`/home/ubuntu/pluto_ws/src:/home/ubuntu/catkin_ws/src:/opt/ros/kinetic/share`
+`/home/ubuntu/pluto_ws/src:/opt/ros/kinetic/share`
 
 
 
@@ -105,8 +111,6 @@ On your **embedded robot computer**, install the packages you need for configura
 
 > `cd ~/pluto_ws/src`
 
-> `git clone https://github.com/lawrence-iviani/Plutobot`
-
 > `git clone https://github.com/linorobot/lino_pid.git`
 
 > `git clone https://github.com/linorobot/lino_msgs.git`
@@ -116,7 +120,16 @@ On your **embedded robot computer**, install the packages you need for configura
 > `sudo apt-get install ros-$(rosversion -d)-teleop-twist-keyboard`
 
 
-### Compile the code 
+### Compile the Dependecies
+
+> `cd .. && catkin_make`
+
+
+### Clone & Compile Pluto
+
+> `cd ~/pluto_ws/src`
+
+> `git clone https://github.com/lawrence-iviani/plutobot`
 
 > `cd .. && catkin_make`
 
