@@ -67,34 +67,45 @@ The system is configured as 2WD, Lidar not yet configured. If you want to change
 ### Create Workspace
 After ROS installation, create and configure your ROS environment.
 
+If interested in details, have a look to: 
 [Creating a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
 
-ROS needs to know which catkin workspace you want to use to find the right packages and dependencies. It would be convenient to automate this every time you open a new terminal.
+ROS needs to know which catkin workspace you want to use to find the right packages and dependencies. It would be convenient to automate this every time you open a new terminal your **embedded robot computer**.
 
-**Workspace used in this project:** _pluto_ws_
+Please note: **Workspace used in this project:** _pluto_ws_
+
+> `mkdir -p ~/pluto_ws/src`
+
+> `cd ~/pluto_ws/`
+
+> `catkin_make`
 
 > `echo "source ~/pluto_ws/devel/setup.bash" >> ~/.bashrc`
 
 > `source ~/.bashrc`
 
+Check the process was successful by printing an environment variable 
+
+`echo $ROS_PACKAGE_PATH`
+
+Something similar should appear
+
+`/home/ubuntu/pluto_ws/src:/home/ubuntu/catkin_ws/src:/opt/ros/kinetic/share`
+
+
 
 ### Install Pluto robot code
 
-On your **embedded robot computer**, install the packages you need for configuration and visualization:
-
-> `cd`
-
-> `git clone https://github.com/lawrence-iviani/Plutobot`
-
-> `cd lino_install`
+On your **embedded robot computer**, install the packages you need for configuration and visualization.
 
 ### Install Lino dependencies 
 
 On your **embedded robot computer**, install the packages you need for configuration and visualization:
 
-
 > `cd ~/pluto_ws/src`
+
+> `git clone https://github.com/lawrence-iviani/Plutobot`
 
 > `git clone https://github.com/linorobot/lino_pid.git`
 
