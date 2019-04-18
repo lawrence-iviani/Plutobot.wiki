@@ -1,6 +1,8 @@
- uDev Rules
+# uDev Rules
 
 The serial ports for the lidar and the Teensy board are defined using its static names on the roslaunch files. In order for the serial ports to be remembered and linked to its static names, a uDev rule must be created (except for Kinect and RealSense). Run Linorobot's uDev tool on the robot's computer:
+
+**NOTE: lidar instructions are NOT UPDATED**
 
 rosrun lino_udev lino_udev.py
 
