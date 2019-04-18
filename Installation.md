@@ -4,12 +4,13 @@ This remarkable company of robots [Ubiquity Robotics](https://ubiquityrobotics.c
 
 
 ## Embedded image
-https://downloads.ubiquityrobotics.com/pi.html 
-https://cdn.ubiquityrobotics.net/2018-11-15-ubiquity-xenial-lxde-raspberry-pi.img.xz 
-Later versions probably could be used
+* https://downloads.ubiquityrobotics.com/pi.html 
+* https://cdn.ubiquityrobotics.net/2018-11-15-ubiquity-xenial-lxde-raspberry-pi.img.xz 
+* Later versions probably could be used
 
 ## Virtual Box Image
 At today, latest is  workstation-1.0.1 	
+
 https://downloads.ubiquityrobotics.com/vm.html
 
 # Wifi and Login
@@ -27,11 +28,12 @@ The system is configured as 2WD, Lidar not yet configured. If you want to change
 ### Create Workspace
 After ROS installation, create and configure your ROS environment.
 
-    [Creating a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+[Creating a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
 
 ROS needs to know which catkin workspace you want to use to find the right packages and dependencies. It would be convenient to automate this every time you open a new terminal.
-**Workspace used in this project: ** _pluto_ws_
+
+**Workspace used in this project:** _pluto_ws_
 
 > `echo "source ~/pluto_ws/devel/setup.bash" >> ~/.bashrc`
 
