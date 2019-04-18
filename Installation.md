@@ -58,11 +58,19 @@ https://winscp.net/eng/download.php
 
 # Install development system
 
+## Control/Development System 
+
+This is your PC, in order to control ROS you need to be in an enabled ROS system, like the virtual machine suggested in this page.
+
+Start the virtual machine and login. 
+
+
 ## Embedded System 
 
 SSH to your **embedded robot computer** and follow the instructions.
 
-The system is configured as 2WD, Lidar not yet configured. If you want to change follow
+The system is configured as 2WD, Lidar not yet configured. If you want to change follow the indication in the present Appendix
+
 
 ### Create Workspace
 After ROS installation, create and configure your ROS environment.
