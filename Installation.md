@@ -141,7 +141,7 @@ At this point enter in plutobot/install_script to install the needed environment
 
 > `cd plutobot/install_script`
 
-if it is the first time during installation use the argument update (this will also take care to update the entire Ubuntu, ROS, Teensy FW)
+if it is the first time during installation use the argument update (this will also take care to update the entire Ubuntu, ROS, Teensy FW). We are assuming that the board has access to the internet.
 
 > `./install update`
 
