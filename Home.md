@@ -8,6 +8,8 @@ Welcome to the Plutobot wiki!
 
 2.2 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-Sensors
 
+2.3 https://github.com/lawrence-iviani/Plutobot/wiki/Linobase-Firmware
+
 # KB
 
 ## Control System
