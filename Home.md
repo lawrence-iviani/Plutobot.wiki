@@ -1,12 +1,12 @@
 Welcome to the Plutobot wiki!
 
-# Installation
-https://github.com/lawrence-iviani/Plutobot/wiki/Installation
+# 1. Installation
+1.1 https://github.com/lawrence-iviani/Plutobot/wiki/Installation
 
-# Configuration
-https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network
+# 2. Configuration
+2.2 https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network
 
-https://github.com/lawrence-iviani/Plutobot/wiki/Configure-Sensors
+2.3 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-Sensors
 
 # KB
 
