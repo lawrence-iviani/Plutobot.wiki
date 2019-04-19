@@ -4,24 +4,22 @@ The serial ports for the lidar and the Teensy board are defined using its static
 
 **NOTE: lidar instructions are NOT UPDATED**
 
-rosrun lino_udev lino_udev.py
+> `rosrun lino_udev lino_udev.py`
 
 Plug in the Teensy board and key in "linobase". Do the same thing for the lidar and name it as "linolidar". Save your uDev rules by pressing CTRL+C.
 
-udev
-
 Copy the saved udev rules to /etc/udev/rules.d:
 
-sudo cp 58-lino.rules /etc/udev/rules.d/58-lino.rules
+> `sudo cp 58-lino.rules /etc/udev/rules.d/58-lino.rules`
 
 Restart udev:
 
-sudo service udev reload
-sudo service udev restart
+> `sudo service udev reload && sudo service udev restart`
 
 Confirm if the uDev rules worked:
 
-ls /dev/linobase
-ls /dev/linolidar
+> `ls /dev/linobase`
+
+> `ls /dev/linolidar`
 
 If the serial ports cannot be detected, restart the robot's computer and check again. Take note that freshly shipped Teensy boards has to be be programmed once before you can see its ports. Proceed to Base Controller to upload the firmware.
