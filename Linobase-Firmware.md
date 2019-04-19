@@ -1,0 +1,100 @@
+Linobase is the component in charge to control/sense
+* Motor
+* IMU
+* TODO: Eventually GPS? (I guess there is a second i2c free with pin 17 and 16
+
+Before uploading the codes, identify and define your robot’s specification in the config file.
+
+On your robot’s computer, open and edit the lino_base_config.h:
+
+roscd linorobot/teensy/firmware/lib/config
+
+nano lino_base_config.h
+
+Make sure to define variable DEBUG as 1 for debugging later.
+
+There's only one firmware for all the supported robot base so you have to define which one you're building.
+
+We use a 2WD differential robot
+
+//uncomment the base you're building
+#define LINO_BASE DIFFERENTIAL_DRIVE // 2WD and Tracked robot w/ 2 motors
+
+**ALL THE OTHER MUST BE COMMENTED**
+
+Define your Motor Driver, we use a ESC
+
+//uncomment the motor driver you're using
+
+#define USE_ESC
+
+**ALL THE OTHER MUST BE COMMENTED**
+
+Define your IMU:
+
+`//uncomment the IMU you're using`
+
+`// #define USE_GY85_IMU`
+
+`// #define USE_MP6050_IMU`
+
+`// #define USE_MPU9150_IMU`
+
+`#define USE_MPU9250_IMU`
+
+Define your robot's specification:
+
+`//define your robot' specs here`
+
+`#define MAX_RPM 330               // motor's maximum RPM`
+
+`#define COUNTS_PER_REV 1550       // wheel encoder's no of ticks per rev`
+
+`#define WHEEL_DIAMETER 0.10       // wheel's diameter in meters`
+
+`#define PWM_BITS 8                // PWM Resolution of the microcontroller`
+
+`#define LR_WHEELS_DISTANCE 0.235  // distance between left and right wheels`
+
+`#define FR_WHEELS_DISTANCE 0.30   // distance between front and rear wheels. Ignore this if you're on 2WD/ACKERMANN`
+
+`#define MAX_STEERING_ANGLE 0.415  // max steering angle. This only applies to Ackermann steering`
+
+If you are unsure what is the encoder’s PPR (COUNTS_PER_REV) – you can check the encoder’s total count from minimal.launch’s terminal (see 2.3.1). Get the recent count and rotate the wheel 360 degrees:
+
+PPR = abs(RECENT_COUNT – INITIAL_COUNT)
+
+If you have the encoder and motor’s specification:
+
+PPR = MOTOR_GEAR_RATIO * ENCODER_RES
+
+The first time you upload your codes using platformio, it will prompt if you want to install the framework (ie. ‘teensy’) you are using. Press ‘y’ to proceed with the installation. Once the framework is installed, plug in the Teensy board to the robot’s computer and upload the codes:
+
+> `roscd linorobot/teensy/firmware`
+
+> `platformio run --target upload`
+
+If and ONLY IF you are using MPU6050 IMU, remember to set use_mag param on imu_madgwick_filter to false since it has no magnetometer. Open imu.launch:
+
+> `roscd linorobot/launch/include/imu`
+
+> `nano imu.launch`
+
+Set the second parameter to false:
+
+<node pkg="imu_filter_madgwick" type="imu_filter_node" name="imu_filter_madgwick" output="screen" respawn="false" >
+
+    <param name="fixed_frame" value="base_footprint" />
+
+    <param name="use_mag" value="true" />
+
+    <param name="publish_tf" value="false" />
+
+    <param name="use_magnetic_field_msg" value="true" /> 
+
+    <param name="world_frame" value="enu" />
+
+    <param name="orientation_stddev" value="0.05" />
+
+</node>
+
