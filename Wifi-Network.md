@@ -27,6 +27,8 @@ Configure your ROS network so your development computer knows where the ROS Mast
 
 > `ifconfig`
 
+expect something like (in this example, a robot via wifi as explained above)
+
 >` wlan0     Link encap:Ethernet  HWaddr b8:27:eb:d8:eb:98`
 
 > `          inet addr:10.42.0.1  Bcast:10.42.0.255  Mask:255.255.255.0`
