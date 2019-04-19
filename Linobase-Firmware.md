@@ -13,6 +13,8 @@ nano lino_base_config.h
 
 Make sure to define variable DEBUG as 1 for debugging later.
 
+// #define DEBUG 1
+
 There's only one firmware for all the supported robot base so you have to define which one you're building.
 
 We use a 2WD differential robot
@@ -87,4 +89,14 @@ Set the second parameter to false:
     <param name="orientation_stddev" value="0.05" />
 
 </node>
+
+**Test by running**
+
+> `roslaunch plutobot minimal.launch`
+
+if you see this, the linobase is not connected see '/dev/linobase' not exists
+
+`[INFO] [1555698249.913223]: Connecting to /dev/linobase at 57600 baud`
+
+`[ERROR] [1555698249.919567]: Error opening serial: [Errno 2] could not open port /dev/linobase: [Errno 2] No such file or directory: '/dev/linobase'`
 
