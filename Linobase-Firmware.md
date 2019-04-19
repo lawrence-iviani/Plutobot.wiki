@@ -7,7 +7,7 @@ Before uploading the codes, identify and define your robot’s specification in 
 
 On your robot’s computer, open and edit the lino_base_config.h:
 
-roscd linorobot/teensy/firmware/lib/config
+roscd plutobot/teensy/firmware/lib/config
 
 nano lino_base_config.h
 
@@ -32,17 +32,11 @@ Define your Motor Driver, we use a ESC
 
 Define your IMU:
 
-`//uncomment the IMU you're using`
-
-`// #define USE_GY85_IMU`
-
-`// #define USE_MP6050_IMU`
-
-`// #define USE_MPU9150_IMU`
+`//uncomment the IMU we're using`
 
 `#define USE_MPU9250_IMU`
 
-Define your robot's specification:
+Define your robot's specification, we use only an ackermann 2wd:
 
 `//define your robot' specs here`
 
@@ -56,10 +50,6 @@ Define your robot's specification:
 
 `#define LR_WHEELS_DISTANCE 0.235  // distance between left and right wheels`
 
-`#define FR_WHEELS_DISTANCE 0.30   // distance between front and rear wheels. Ignore this if you're on 2WD/ACKERMANN`
-
-`#define MAX_STEERING_ANGLE 0.415  // max steering angle. This only applies to Ackermann steering`
-
 If you are unsure what is the encoder’s PPR (COUNTS_PER_REV) – you can check the encoder’s total count from minimal.launch’s terminal (see 2.3.1). Get the recent count and rotate the wheel 360 degrees:
 
 PPR = abs(RECENT_COUNT – INITIAL_COUNT)
@@ -70,13 +60,13 @@ PPR = MOTOR_GEAR_RATIO * ENCODER_RES
 
 The first time you upload your codes using platformio, it will prompt if you want to install the framework (ie. ‘teensy’) you are using. Press ‘y’ to proceed with the installation. Once the framework is installed, plug in the Teensy board to the robot’s computer and upload the codes:
 
-> `roscd linorobot/teensy/firmware`
+> `roscd plutobot/teensy/firmware`
 
 > `platformio run --target upload`
 
 If and ONLY IF you are using MPU6050 IMU, remember to set use_mag param on imu_madgwick_filter to false since it has no magnetometer. Open imu.launch:
 
-> `roscd linorobot/launch/include/imu`
+> `roscd plutobot/launch/include/imu`
 
 > `nano imu.launch`
 
