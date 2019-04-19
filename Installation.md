@@ -34,7 +34,7 @@ If you are not running on one of ubiquity robots run
 
 > `sudo systemctl disable magni-base `
 
-to ensure that our startup scripts get disabled. 
+to ensure that startup scripts get disabled. 
 
 
 
