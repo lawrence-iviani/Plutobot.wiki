@@ -137,22 +137,19 @@ On your **embedded robot computer**, install the packages you need for configura
 
 > `git clone https://github.com/lawrence-iviani/plutobot`
 
-> `git clone https://github.com/linorobot/lino_pid.git`
+At this point enter in plutobot/install_script to install the needed environment and check a couple of things
 
-> `git clone https://github.com/linorobot/lino_msgs.git`
+> `cd plutobot/install_script`
 
-> `git clone https://github.com/linorobot/lino_visualize.git`
+if it is the first time during installation use the argument update (this will also take care to update the entire Ubuntu, ROS, Teensy FW)
 
-> `sudo apt-get install ros-$(rosversion -d)-teleop-twist-keyboard`
+> `./install update`
 
+Otherwise is enough
 
-### Compile the Robot
-
-> `cd .. && catkin_make`
+> `./install `
 
 Quick check, try to run 
-
-running 
 
 > `roslaunch plutobot minimal.launch`
 
