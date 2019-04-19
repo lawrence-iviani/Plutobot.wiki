@@ -34,6 +34,7 @@ Configure your ROS network so your development computer knows where the ROS Mast
 > `          inet6 addr: fe80::ba27:ebff:fed8:eb98/64 Scope:Link`
 
 etc.
+So in this case <robot-ip> = 10.42.0.1
 
 **Embedded Platform:**
 
