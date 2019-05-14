@@ -10,6 +10,8 @@ Welcome to the Plutobot wiki!
 
 2.3 https://github.com/lawrence-iviani/Plutobot/wiki/Linobase-Firmware
 
+2.4 https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base
+
 # KB
 
 ## Control System
