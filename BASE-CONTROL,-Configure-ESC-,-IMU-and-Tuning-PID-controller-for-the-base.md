@@ -21,18 +21,18 @@ This can be set via proper command in the terminal via send (rember to set the c
 
 > _1. Pull the transmitter stick to maximum forward position, blue LED flash, and then the red LED lights solid._
 
-> Terminal:_  PWM 400_
+> Terminal: _PWM 400_
 
 > _2. Then push throttle stick to max brake position, the red LED will be flashing, and then the blue and red LED_
 > _lights._
 
-> Terminal: _ PWM -400_
+> Terminal: _PWM -400_
 
 > _3. Return throttle stick to neutral position, the red and blue LED flash, and then the long light for about 2_
 > _seconds, the red and blue LED light flashing two times, return the work mode. The transmitter calibration_
 > _completed._
 
-> Terminal: STOP
+> Terminal:  _STOP_
 
 
 # IMU
