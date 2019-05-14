@@ -1,6 +1,38 @@
 
 # Calibrate ESC
-TODO
+Using a test app  it is possible to connect directly the ESC and set the PWM.
+In pluto_ws/src/plutobot/teensy/firmware/lib/encoder/ESC_And_Encoder_Test run
+
+`> ESC_And_Encoder.ino`
+
+Usually you want to run on  your pc the ArduinoIDE.
+
+The ESC used are [https://hobbyking.com/en_us/turnigy-trackstar-1-10-70a-waterproof-car-esc-sensored-only.html?___store=en_us](Turnigy TrackStar 1/10 70A Waterproof Car ESC (Sensored Only))
+
+ ![ESC](https://images.app.goo.gl/c8zdjhJe8kCDSEHb7) 
+
+Procedure to follow can be found at [Hextronik TrackStar 10TH waterproof sensored ESC Manual](https://drive.google.com/open?id=1UH0vME2UiafP7JFpry0oJYvQN822jqDh)
+
+The operation to perform are set the motor with Forward PWM, neutral Backward PWM with ESC_And_Encoder.ino
+This can be set via proper command in the terminal via send (rember to set the correct BAUD rate (57600) and the terminal: _Both BL & CR_
+
+> _Connect the ESC, battery and signal line, and then press the switch button for about 3 seconds, the blue LED_
+> _long bright solid, the ESC is into the transmitter calibration mode:_
+
+> _1. Pull the transmitter stick to maximum forward position, blue LED flash, and then the red LED lights solid._
+
+> Terminal:_  PWM 400_
+
+> _2. Then push throttle stick to max brake position, the red LED will be flashing, and then the blue and red LED_
+> _lights._
+
+> Terminal: _ PWM -400_
+
+> _3. Return throttle stick to neutral position, the red and blue LED flash, and then the long light for about 2_
+> _seconds, the red and blue LED light flashing two times, return the work mode. The transmitter calibration_
+> _completed._
+
+> Terminal: STOP
 
 
 # IMU
