@@ -87,7 +87,7 @@ Once the dashboard is open, import the .perspective file by clicking Perspective
 
 Click pid_configure under Dynamic Reconfigure window and slide the parameters at the bottom right window to tune your PID constants. Drive the robot and see the results from the graph.
 
-[Here](http://smithcsrobot.weebly.com/uploads/6/0/9/5/60954939/pid_control_document.pdf) are some tips how to configure your PID constants (Page 13).
+![Here](http://smithcsrobot.weebly.com/uploads/6/0/9/5/60954939/pid_control_document.pdf) are some tips how to configure your PID constants (Page 13).
 
 Once your PID constants are tuned, record the values and edit the config file:
 
