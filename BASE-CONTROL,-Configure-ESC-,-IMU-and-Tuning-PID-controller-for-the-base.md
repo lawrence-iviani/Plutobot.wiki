@@ -34,6 +34,7 @@ This can be set via proper command in the terminal via send (rember to set the c
 
 > Terminal:  _STOP_
 
+**Please Note the motor are reversed, it is possible to calibrate once a time! (check the PWM in the log)**
 
 # IMU
 Before anything else, you would want to connect the IMU to the Teensy board for calibration. Since the calibration process requires you to tilt the IMU in different directions, it would be handy especially for heavier robots to calibrate the IMU before connecting the rest of the components. Connect the IMU to the Teensy board as shown below and remember to mark which side of the IMU will be facing the front. This is to ensure that the IMU's orientation is correct once you mount it in the robot. To calibrate, run the following on the robot computer:
