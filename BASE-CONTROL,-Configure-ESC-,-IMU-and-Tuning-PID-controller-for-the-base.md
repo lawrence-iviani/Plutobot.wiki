@@ -1,3 +1,7 @@
+Free inspired and copied contents from:
+https://github.com/linorobot/linorobot/wiki/2.-Base-Controller 
+
+
 
 # Calibrate ESC
 Using a test app  it is possible to connect directly the ESC and set the PWM.
