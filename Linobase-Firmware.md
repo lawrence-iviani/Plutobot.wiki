@@ -42,15 +42,28 @@ Define your robot's specification, we use only an ackermann 2wd:
 
 `//define your robot' specs here`
 
-`#define MAX_RPM 330               // motor's maximum RPM`
+`#define MAX_RPM 330               // motor's maximum RPM, here limit your max RPM. Stay on safe (with 15 cm diameter 180 RPM are around 5 km/h`
 
-`#define COUNTS_PER_REV 1550       // wheel encoder's no of ticks per rev`
+`#define COUNTS_PER_REV 6*5       // wheel encoder's no of ticks per rev, ACTUALLY THERE IS MOUNTED A RATIO 1:5,ONE MOTOR ROATION IS 6 TICKS 
 
-`#define WHEEL_DIAMETER 0.10       // wheel's diameter in meters`
+// wheel encoder's no of ticks per rev (e.g motors for one rotation should be 6, then multiplied for the number of the gear ratio e.g 1:5 is 30 counts per rev)`
+
+`#define WHEEL_DIAMETER 0.15       // wheel's diameter in meters`
 
 `#define PWM_BITS 8                // PWM Resolution of the microcontroller`
 
 `#define LR_WHEELS_DISTANCE 0.235  // distance between left and right wheels`
+
+ `  #define PWM_MAX 100   //Set lower PWM for better control (read as: avoid lost of control)`
+
+  `#define PWM_MIN -115  //-PWM_MAX`
+
+  `#define PWM_POSITIVE_MIN_THRESHOLD 45 	  // The minimum threshold for pwm in brushless control. An offset for the 0 to PWM MAX`
+
+  `#define PWM_NEGATIVE_MIN_THRESHOLD -55 	  // The minimum threshold for pwm in brushless control. An offset for the 0 to PWM MIN`
+
+PWM is used to  control brushless motors. They can mapped to a proper PWM range with PWM_MAX PWM_MIN PWM_POSITIVE_MIN_THRESHOLD PWM_NEGATIVE_MIN_THRESHOLD.
+Ot can be found empirically with test application _ESC_Ramp.ino_ 
 
 If you are unsure what is the encoder’s PPR (COUNTS_PER_REV) – you can check the encoder’s total count from minimal.launch’s terminal (see 2.3.1). Get the recent count and rotate the wheel 360 degrees:
 
