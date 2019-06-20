@@ -17,7 +17,7 @@ _The configuration refer to be connected to a simple local network. _
 _The one I have created is 192.168.0.0/24 with fix IP for Lidar(192.168.0.50) and Pi(192.168.0.51). _
 _Change accordingly to your need, this was for an easy debug configuartion._
 
-In order to setup a static IP, I didn't find a better working way to set the static IP address (the ubiquity image seems to use something very specific ? Or just becoming old?)
+In order to setup a static IP, you need to hack a little bit some configuration file.
 
 check your network name (normally is eth0 but here the MAC address is used instead) by running ifconfig in a console on the embedded PC
 
@@ -25,21 +25,33 @@ check your network name (normally is eth0 but here the MAC address is used inste
 
 You should find something starting for enxb827 ....... the last part is the mac address HW specific.
 
-Use as superuser vi, nano or transfer with an editor (BUT BE CAREFUL ABOUT THE ENDLINE, Windows uses another endline than Unix so the script could not work)
+Use as superuser vi, nano or transfer with an editor (BUT BE CAREFUL ABOUT THE ENDLINE, Windows uses another endline 
+than Unix so the script could not work) modify the file 
 
-> sudo vi /etc/rc.local 
-
-and add this line
-
-> ifconfig -v enxb827eb8dbecd 192.168.0.51 netmask 255.255.255.0 up 
-
-or  for debugging purpose
-
-`ifconfig -v enxb827eb8dbecd 192.168.0.51 netmask 255.255.255.0 up 1>/home/ubuntu/pluto_service_lastboot_err 2>/home/ubuntu/pluto_service_lastboot_stdout`
+> ubuntu@ubiquityrobot:~$ sudo vi /etc/network/interfaces
 
 
-Check the file attribute, should be exectuable by all
-> -rwxr-xr-x 1 root root 577 Jun 20  2019 /etc/rc.local*
+`auto lo` 
+
+`iface lo inet loopback`
+
+
+
+`auto eth0`
+
+`iface eth0 inet static`
+        `address 192.168.0.51`
+        `netmask 255.255.255.0`
+        `gateway 192.168.0.1`
+
+
+`auto enxb827eb8dbecd`
+
+`iface enxb827eb8dbecd inet static`
+        `address 192.168.0.51`
+        `netmask 255.255.255.0`
+        `gateway 192.168.0.1`
+
 
 Reboot and check the IP is correct.
 
@@ -79,3 +91,57 @@ If not check the .bashrc
 
 If you're using a different LIDAR sensor, change the default launch file in laser.launch to run the correct ROS driver during run time. Here are some good tips from Clearpath Robotics how to select the right sensor for your application.
 
+## Install the proper ROS Driver
+
+In ROS page mantained by SICK you can find the ROS node to run the different Lidars
+
+[ROS sick_scan](http://wiki.ros.org/sick_scan)
+
+The family is TiM571 p/n [1079742](https://www.sick.com/media/docs/9/29/229/Operating_instructions_TiM55x_TiM56x_TiM57x_de_IM0051229.PDF)
+	
+1 layer max. range: 25m, ang. resol. 0.33 [deg] Scan-Rate: 15 Hz 
+
+Follow the instructions at chapter 2 in the page, by cloning and  compiling the module, on the embedded system.
+
+
+`source /opt/ros/<rosdistro>/setup.bash`
+`mkdir -p ~/pluto_ws/src/`
+`cd ~/pluto_ws/src/`
+`git clone -b devel --single-branch git://github.com/SICKAG/sick_scan.git`
+`cd ..`
+`catkin_make`
+
+## Testing the driver
+
+In the embedded system run (to be confirmed use sick_tim_5xx)
+
+`roslaunch sick_scan  sick_scan sick_tim_5xx.launch`
+
+In the VM you can use RVIZ, but it seems to crash in the virtual machine. (Investigation on going)
+
+ rviz rviz
+
+If rviz crash you can subscribe to a topic like on your development computer
+
+`ubuntu@ubuntu-VirtualBox:~$ rostopic list`
+`/cloud`
+`/cloud_radar_rawtarget`
+`/cloud_radar_track`
+`/diagnostics`
+`/imu`
+`/radar`
+`/rosout`
+`/rosout_agg`
+`/scan`
+`/sick_tim_5xx/parameter_descriptions`
+`/sick_tim_5xx/parameter_updates`
+
+if run a on an active topic you should see some messages
+
+`rostopic echo /cloud`
+
+
+
+VERIFIY FOR LASER SCAN MESSAGES!!
+
+`source ~/pluto_ws/install/setup.bash`
