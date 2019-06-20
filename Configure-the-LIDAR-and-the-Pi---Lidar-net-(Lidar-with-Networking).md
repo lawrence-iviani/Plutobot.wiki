@@ -17,7 +17,7 @@ In order to setup a static IP, I didn't find a better working way to set the sta
 
 check your network name (normally is eth0 but here the MAC address is used instead) by running ifconfig in a console on the embedded PC
 
-![mac address eth0 pluto PI](https://drive.google.com/open?id=1MnrXcbqzaIh73Q56bZlDQIGj3paAcUR9)
+![mac address eth0 pluto PI](https://drive.google.com/open?id=1MnrXcbqzaIh73Q56bZlDQIGj3paAcUR9/view)
 
 You should find something starting for enxb827 ....... the last part is the mac address HW specific.
 
@@ -53,16 +53,15 @@ _Probably you have to adjust your network for the first configuration_
 
 Detection and connection, you should see something like this
 
-![device connection](https://drive.google.com/open?id=1vf9nvT85nagxZpVSv-UjRJ8zJCp_dC0R)
+![device connection](https://drive.google.com/open?id=1vf9nvT85nagxZpVSv-UjRJ8zJCp_dC0R/view)
 
 Change the IP to be compatible your LAN
 
-![lidar_net_config](https://drive.google.com/open?id=1XiXySWEb4MpkSKAhYVAjDwLrig2MxQV_)
+![lidar_net_config](https://drive.google.com/open?id=1XiXySWEb4MpkSKAhYVAjDwLrig2MxQV_/view)
 
 If everything is working at network connection you should be able to ping the Lidar from the PI and if your PC is in the same LAN you can also connect to the sensor
 
-![detection example](https://drive.google.com/open?id=1ifCq4ys8CGX9Q4rb-Ik6e6UReHXeg3e5)
-
+![detection example](https://drive.google.com/open?id=1ifCq4ys8CGX9Q4rb-Ik6e6UReHXeg3e5/view)
 
 
 # ROS Environment
