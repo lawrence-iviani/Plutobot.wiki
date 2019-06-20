@@ -105,10 +105,15 @@ Follow the instructions at chapter 2 in the page, by cloning and  compiling the 
 
 
 `source /opt/ros/<rosdistro>/setup.bash`
+
 `mkdir -p ~/pluto_ws/src/`
+
 `cd ~/pluto_ws/src/`
+
 `git clone -b devel --single-branch git://github.com/SICKAG/sick_scan.git`
+
 `cd ..`
+
 `catkin_make`
 
 ## Testing the driver
@@ -123,17 +128,27 @@ In the VM you can use RVIZ, but it seems to crash in the virtual machine. (Inves
 
 If rviz crash you can subscribe to a topic like on your development computer
 
-`ubuntu@ubuntu-VirtualBox:~$ rostopic list`
-`/cloud`
+`ubuntu@ubuntu-VirtualBox:~$ rostopic list
+/cloud`
+
 `/cloud_radar_rawtarget`
+
 `/cloud_radar_track`
+
 `/diagnostics`
+
 `/imu`
+
 `/radar`
+
 `/rosout`
+
 `/rosout_agg`
+
 `/scan`
+
 `/sick_tim_5xx/parameter_descriptions`
+
 `/sick_tim_5xx/parameter_updates`
 
 if run a on an active topic you should see some messages
