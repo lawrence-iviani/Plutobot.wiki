@@ -128,8 +128,9 @@ In the VM you can use RVIZ, but it seems to crash in the virtual machine. (Inves
 
 If rviz crash you can subscribe to a topic like on your development computer
 
-`ubuntu@ubuntu-VirtualBox:~$ rostopic list
-/cloud`
+`ubuntu@ubuntu-VirtualBox:~$ rostopic list`
+
+`/cloud`
 
 `/cloud_radar_rawtarget`
 
