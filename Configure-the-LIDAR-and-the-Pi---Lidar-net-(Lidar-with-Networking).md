@@ -99,6 +99,8 @@ In ROS page mantained by SICK you can find the ROS node to run the different Lid
 
 The family is TiM571 p/n [1079742](https://www.sick.com/media/docs/9/29/229/Operating_instructions_TiM55x_TiM56x_TiM57x_de_IM0051229.PDF)
 	
+[Lidar Details](https://drive.google.com/open?id=1U5A79daWHowT9dJ3QJRbdNf1QMYxzny5)
+
 1 layer max. range: 25m, ang. resol. 0.33 [deg] Scan-Rate: 15 Hz 
 
 Follow the instructions at chapter 2 in the page, by cloning and  compiling the module, on the embedded system.
@@ -130,32 +132,26 @@ If rviz crash you can subscribe to a topic like on your development computer
 
 `ubuntu@ubuntu-VirtualBox:~$ rostopic list`
 
-`/cloud`
-
-`/cloud_radar_rawtarget`
-
-`/cloud_radar_track`
-
-`/diagnostics`
-
-`/imu`
-
-`/radar`
-
-`/rosout`
-
-`/rosout_agg`
-
-`/scan`
-
-`/sick_tim_5xx/parameter_descriptions`
-
-`/sick_tim_5xx/parameter_updates`
+[topics list](https://drive.google.com/open?id=1jXqloYi7pMYg8JYX-OUdMklDYJ442SoB)
 
 if run a on an active topic you should see some messages
 
 `rostopic echo /cloud`
 
+## Visualize Lidar Data
+
+On your development computer, be sure to have installed lino_visualize
+
+`git clone https://github.com/linorobot/lino_visualize.git`
+
+Then  run rviz:
+
+`roscd lino_visualize/rviz`
+
+`rviz -d laser.rviz`
+
+
+git clone https://github.com/linorobot/lino_visualize.git
 
 
 VERIFIY FOR LASER SCAN MESSAGES!!
