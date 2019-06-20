@@ -98,14 +98,9 @@ On your robot’s computer, open a new terminal:
 Run minimal.launch:
 
 
-> `roslaunch linorobot minimal.launch`
+> `roslaunch linorobot  minimal_with_PID.launch`
 
-On your development computer, open 3 new terminals:
-
-Run pid_configure:
-
-
-`> rosrun lino_pid pid_configure`
+On your development computer, every command in a new terminal:
 
 
 Run teleop_twist_keyboard:
@@ -113,9 +108,13 @@ Run teleop_twist_keyboard:
 
 > `rosrun teleop_twist_keyboard teleop_twist_keyboard.py`
 
+**Alternative way**
 
+> on your  development computer run pid_configure:
 
-Open rqt:
+> `> rosrun lino_pid pid_configure`
+
+To visualize the on your  development computer  Open rqt:
 
 > `rqt`
 
