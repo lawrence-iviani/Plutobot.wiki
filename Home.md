@@ -12,7 +12,7 @@ Welcome to the Plutobot wiki!
 
 2.4 https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base
 
-2.5 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking),-All about how to setup the Lidar SICK Tim 571 in network with the Pi
+2.5 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking) ,-All about how to setup the Lidar SICK Tim 571 in network with the Pi
 
 # KB
 
