@@ -83,9 +83,13 @@ If everything is working at network connection you should be able to ping the Li
 # ROS Environment
 To achieve full autonomy, navigation stack requires a robot to have at least one source of laser information to perceive the robot's environment and avoid obstacles along its way. Linorobot supports multiple LIDAR and 3D depth sensors configurable through an env variable LINOLIDAR. This configuration is done MANUALLY during installation. You can run:
 
-echo $LINOLIDAR
+`echo $LINOLIDAR`
 
-on your robot's computer to check the configured LIDAR for your build. It should be SICK
+`LINOLIDAR=sick_tim_5xx`
+
+
+on your robot's computer to check the configured LIDAR for your build. It should be _sick_tim_5xx_
+Change accordingly with your setup/
 
 If not check the .bashrc
 
