@@ -44,7 +44,7 @@ Once you have established which version of Node.js you have installed from the U
 
 # Running rosbridge websocket
 
-roslaunch rosbridge_server rosbridge_websocket.launch
+` roslaunch rosbridge_server rosbridge_websocket.launch`
 
 # Install Teleop via websocket
 
