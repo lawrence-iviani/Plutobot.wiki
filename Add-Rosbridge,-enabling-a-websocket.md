@@ -42,6 +42,10 @@ To check which version of Node.js you have installed after these initial steps, 
 
 Once you have established which version of Node.js you have installed from the Ubuntu repositories, you can decide whether or not you would like to work with different versions, package archives, or version managers. Next, we'll discuss these elements, along with more flexible and robust methods of installation.
 
+# Running rosbridge websocket
+
+roslaunch rosbridge_server rosbridge_websocket.launch
+
 # Install Teleop via websocket
 
 https://github.com/GT-RAIL/keyboardteleopjs
