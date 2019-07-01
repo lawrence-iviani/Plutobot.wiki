@@ -12,7 +12,7 @@ The basic or one-off usage is with the install script, which can be as simple as
 
 `$ rosrun robot_upstart install  rosbridge_server/launch/rosbridge_websocket.launch`
 
-This will create a job called myrobot on your machine, which launches base.launch. It will start automatically when you next start your machine, or you can bring it up and down manually:
+This will create a job called rosbridge_websocket on your machine, which launches rosbridge_websocket.launch. It will start automatically when you next start your machine, or you can bring it up and down manually:
 
 `$ sudo service rosbridge_websocket start`
 
