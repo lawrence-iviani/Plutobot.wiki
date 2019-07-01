@@ -16,6 +16,9 @@ Welcome to the Plutobot wiki!
 
 2.6 https://github.com/lawrence-iviani/Plutobot/wiki/Add-Rosbridge,-enabling-a-websocket
 
+# Web GUI
+4.1 https://github.com/lawrence-iviani/PlutoWebapp
+
 # KB
 
 ## Control System
