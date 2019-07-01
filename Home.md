@@ -16,8 +16,18 @@ Welcome to the Plutobot wiki!
 
 2.6 https://github.com/lawrence-iviani/Plutobot/wiki/Add-Rosbridge,-enabling-a-websocket
 
+# SLAM and Navigate
+
+3.1 Refer to original page https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map
+
+3.2 Refer to original page https://github.com/linorobot/linorobot/wiki/7.-Autonomous-Navigation
+
 # Web GUI
-4.1 https://github.com/lawrence-iviani/PlutoWebapp
+4.1 https://github.com/lawrence-iviani/Plutobot/wiki/Add-Rosbridge,-enabling-a-websocket
+
+4.2 https://github.com/lawrence-iviani/Plutobot/wiki/Starting-ROS-services
+
+4.3 https://github.com/lawrence-iviani/PlutoWebapp
 
 # KB
 
