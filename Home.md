@@ -14,8 +14,6 @@ Welcome to the Plutobot wiki!
 
 2.5 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking) ,-All about how to setup the Lidar SICK Tim 571 in network with the Pi
 
-2.6 https://github.com/lawrence-iviani/Plutobot/wiki/Add-Rosbridge,-enabling-a-websocket
-
 # SLAM and Navigate
 
 3.1 Refer to original page https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map
