@@ -25,7 +25,9 @@ Welcome to the Plutobot wiki!
 
 4.2 https://github.com/lawrence-iviani/Plutobot/wiki/Starting-ROS-services
 
-4.3 https://github.com/lawrence-iviani/PlutoWebapp
+4.3 https://github.com/lawrence-iviani/Plutobot/wiki/Run-pluto-with-an-experimental-webapp
+
+4.4 https://github.com/lawrence-iviani/PlutoWebapp
 
 # KB
 
