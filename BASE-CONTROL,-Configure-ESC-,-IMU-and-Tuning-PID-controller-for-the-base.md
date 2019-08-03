@@ -48,12 +48,12 @@ Before anything else, you would want to connect the IMU to the Teensy board for 
 
 Open a new terminal and run minimal.launch:
 
-> `roslaunch linorobot minimal.launch`
+> `roslaunch plutobot minimal.launch`
 
 
 On another terminal, run the IMU calibration node:
 
-`> roscd linorobot/param/imu`
+`> roscd plutobot/param/imu`
 
 `> mv imu_calib.yaml imu_calib0.yaml `
 
@@ -74,7 +74,7 @@ If you’re building a mecanum drive robot take note of the roller’s orientati
 
 On your robot's computer, run the launch file to start ROS and rosserial_python:
 
-`> roslaunch linorobot minimal.launch`
+`> roslaunch plutobot minimal.launch`
 
 On your development computer, run teleop_twist_keyboard:
 
@@ -98,7 +98,7 @@ On your robot’s computer, open a new terminal:
 Run minimal.launch:
 
 
-> `roslaunch linorobot  minimal_with_PID.launch`
+> `roslaunch plutobot  minimal_with_PID.launch`
 
 On your development computer, every command in a new terminal:
 
@@ -130,7 +130,7 @@ Click pid_configure under Dynamic Reconfigure window and slide the parameters at
 Once your PID constants are tuned, record the values and edit the config file:
 
 
-> `roscd linorobot/teensy/firmware/lib/config`
+> `roscd plutobot/teensy/firmware/lib/config`
 
 > `nano lino_base_config.h`
 
@@ -148,6 +148,6 @@ and change the values of K_P, K_I, K_D to the PID values you have recorded. Also
 Upload the updated PID constants to the Teensy board:
 
 
-> `roscd linorobot/teensy/firmware`
+> `roscd plutobot/teensy/firmware`
 
 > `platformio run --target upload`
