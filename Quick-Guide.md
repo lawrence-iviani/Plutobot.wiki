@@ -1,7 +1,7 @@
 # Quick Start
 
 This guide is more a resume on ROS command
-We assume you have a working bot
+We assume you have a working bot.
 
 ## Launch file
 
@@ -18,6 +18,8 @@ navigation:
 ## 
 
 # Test/Troubleshooting
+
+## Wifi
 
 ## lino_base configuration
 
