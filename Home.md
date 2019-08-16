@@ -1,6 +1,6 @@
 Welcome to the Plutobot wiki!
 
-# 1. Quick Guide
+# 0. Quick Guide
 https://github.com/lawrence-iviani/Plutobot/wiki/Quick-Guide
 
 # 1. Installation
