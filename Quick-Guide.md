@@ -21,15 +21,31 @@ navigation:
 
 ## Wifi
 
+[no name server](https://en.wikipedia.org/wiki/Resolv.conf)
+
 ## lino_base configuration
 
-## Motor Verification
+## Motor Verification and ESC calibration
 
-## PID Configuration
+[Configure and calibrate ESC](https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base)
 
 ## Sensor Static TF
 
-## IMU Calibration
+[ROS Coordinate frames](https://www.ros.org/reps/rep-0105.html)
+
+## IMU Calibration 
+
+[IMU message definition](https://answers.ros.org/question/200480/imu-message-definition/)
+
+## PID Configuration
+
+## Odometry
+
+[Original Odometry Page Linobot](https://github.com/linorobot/linorobot/wiki/3.-Odometry)
+
+## Laser
+
+[See Lidar page Configuration](https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking))
 
 ## SLAM Test
 
