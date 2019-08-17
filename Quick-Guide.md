@@ -25,9 +25,21 @@ navigation:
 
 ## lino_base configuration
 
+[Power train parameter, teensy FW](https://github.com/linorobot/linorobot/wiki/2.-Base-Controller#21-uploading-the-firmware)
+
+Configuration size etc
+
 ## Motor Verification and ESC calibration
 
-[Configure and calibrate ESC](https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base)
+[Configure and calibrate ESC](https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base#calibrate-esc)
+
+## RPM Check
+
+https://github.com/linorobot/linorobot/wiki/2.-Base-Controller#23-running-the-robot
+
+Spike and video about transmission
+
+**TODO: image about PWM SPIKES**
 
 ## Sensor Static TF
 
@@ -37,7 +49,16 @@ navigation:
 
 [IMU message definition](https://answers.ros.org/question/200480/imu-message-definition/)
 
-## PID Configuration
+[Calibrate IMU](https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base#imu)
+
+
+## PID Configuration and Min/Max threshold PWM
+
+[PID Linobot](https://github.com/linorobot/linorobot/wiki/2.-Base-Controller#24-calibrating-pid)
+
+New PWM detection
+
+TODO: image about minimum threshold PWM
 
 ## Odometry
 
