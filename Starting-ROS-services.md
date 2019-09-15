@@ -18,7 +18,41 @@ This will create a job called rosbridge_websocket on your machine, which launche
 
 `$ sudo service rosbridge_websocket stop`
 
-or for pluto
+For pluto service, it is mostly the same but a hotfix to apply:
+
+**Add the LINOLIDAR variable to the automatic generated file in /usr/sbin/pluto-start**
+
+Find at the end of the file this part:
+
+`export ROS_HOSTNAME=$(hostname)`
+
+`export ROS_MASTER_URI=http://127.0.0.1:11311`
+
+`export ROS_HOME=${ROS_HOME:=$(echo ~ubuntu)/.ros}`
+
+`export ROS_LOG_DIR=$log_path`
+
+
+and modify accordingly to .bashrc in the ubuntu home folder:
+* See [Lidar ROS env](https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking)#ros-environment)
+* and see for [Wifi IP](https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network#configure-ros-over-network-dev-pc----control----embedded-pi)
+
+In this case, it is:
+
+`export ROS_HOSTNAME=10.42.0.1`
+
+`export ROS_MASTER_URI=http://10.42.0.1:11311`
+
+`export ROS_HOME=${ROS_HOME:=$(echo ~ubuntu)/.ros}`
+
+`export ROS_LOG_DIR=$log_path`
+
+`export LINOLIDAR=sick_tim_5xx`
+
+**Note that if you regenerated the service the above modification will be overwritten**
+
+
+At this point to run the service for pluto, just 
 
 `$ sudo service pluto start`
 
