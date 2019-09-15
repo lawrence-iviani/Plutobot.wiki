@@ -18,6 +18,12 @@ This will create a job called rosbridge_websocket on your machine, which launche
 
 `$ sudo service rosbridge_websocket stop`
 
+or for pluto
+
+`$ sudo service pluto start`
+
+`$ sudo service pluto stop`
+
 At this point I saw that rosbridge socket dies if run before the roscore run by the ubiquity robot.
 This means it has to wait. I found the better way is to run everything as rc.local in the system V service management.
 
