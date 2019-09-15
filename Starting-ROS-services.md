@@ -36,6 +36,7 @@ Find at the end of the file this part:
 and modify accordingly to .bashrc in the ubuntu home folder:
 * See [Lidar ROS env](https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking)#ros-environment)
 * and see for [Wifi IP](https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network#configure-ros-over-network-dev-pc----control----embedded-pi)
+* [Lino base ROS env](https://github.com/lawrence-iviani/Plutobot/wiki/Linobase-Firmware#ros-environment)
 
 In this case, the lines become:
 
@@ -48,6 +49,9 @@ In this case, the lines become:
 `export ROS_LOG_DIR=$log_path`
 
 `export LINOLIDAR=sick_tim_5xx`
+
+`export LINOBASE=2wd`
+
 
 **Note that if you regenerated the service the above modification will be overwritten**
 
