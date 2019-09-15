@@ -37,7 +37,7 @@ and modify accordingly to .bashrc in the ubuntu home folder:
 * See [Lidar ROS env](https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking)#ros-environment)
 * and see for [Wifi IP](https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network#configure-ros-over-network-dev-pc----control----embedded-pi)
 
-In this case, it is:
+In this case, the lines become:
 
 `export ROS_HOSTNAME=10.42.0.1`
 
