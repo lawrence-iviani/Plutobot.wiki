@@ -113,3 +113,17 @@ if you see this, the linobase is not connected see '/dev/linobase' not exists
 
 `[ERROR] [1555698249.919567]: Error opening serial: [Errno 2] could not open port /dev/linobase: [Errno 2] No such file or directory: '/dev/linobase'`
 
+# ROS Environment
+To achieve full autonomy, navigation stack requires to know which type of BOT is.
+
+This configuration is done MANUALLY during installation. You can run:
+
+`echo $LINOBASE`
+
+`LINOBASE=2wd`
+
+on your robot's computer to check the configured LINOBASE for your build. It should be _2wd_
+Change accordingly with your setup
+
+If not check the .bashrc
+
