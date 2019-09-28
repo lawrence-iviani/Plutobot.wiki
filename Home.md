@@ -1,5 +1,7 @@
 Welcome to the Plutobot wiki!
 
+![Logo](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/logo.png)
+
 # 0. Quick Guide
 https://github.com/lawrence-iviani/Plutobot/wiki/Quick-Guide
 
@@ -7,6 +9,9 @@ https://github.com/lawrence-iviani/Plutobot/wiki/Quick-Guide
 1.1 https://github.com/lawrence-iviani/Plutobot/wiki/Installation
 
 # 2. Configuration
+
+These steps assume you have started from scratch or you want to reconfigure the bot
+
 2.1 https://github.com/lawrence-iviani/Plutobot/wiki/Wifi-Network
 
 2.2 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-Sensors
@@ -18,6 +23,8 @@ https://github.com/lawrence-iviani/Plutobot/wiki/Quick-Guide
 2.5 https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking) ,-All about how to setup the Lidar SICK Tim 571 in network with the Pi
 
 # SLAM and Navigate
+
+These are the original page from Linobot, there are no differences from the operative point of view. THe only change you have to pay attention are the name of the bot (plutobot) and catkin workspace (e.g catkin_ws ) in use.
 
 3.1 Refer to original page https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map
 
