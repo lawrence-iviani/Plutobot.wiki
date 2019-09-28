@@ -11,16 +11,29 @@ In pluto_ws/src/plutobot/teensy/firmware/lib/encoder/ESC_And_Encoder_Test run
 
 Usually you want to run on  your pc the ArduinoIDE.
 
-The ESCs used are 
-[https://hobbyking.com/en_us/turnigy-trackstar-1-10-70a-waterproof-car-esc-sensored-only.html?___store=en_us](Turnigy TrackStar 1/10 70A Waterproof Car ESC (Sensored Only))
+The ESCs and motors used are: 
+[https://hobbyking.com/en_us/trackstar-genii-120a-1-10th-scale-sensored-brushless-car-esc-roar-brca-approved.html](TrackStar GenII 120A 1/10th Scale Sensored Brushless Car ESC (ROAR/BRCA approved))
 
-[ESC](https://drive.google.com/open?id=1BWp91c2mE7j-fUQJ5ly4EtREHF07z6Gw) 
+Note the 25.5T windings per coil
 
-Procedure to follow can be found at 
-[Hextronik TrackStar 10TH waterproof sensored ESC Manual](https://drive.google.com/open?id=1UH0vME2UiafP7JFpry0oJYvQN822jqDh)
+[https://hobbyking.com/en_us/trackstar-1-10th-brushless-sensored-motor-v2-25-5t-for-f1.html?___store=en_us](Trackstar 1/10th Brushless Sensored Motor V2 25.5T for F1 )
+
+ESC Programmer
+
+[ESC Programmer](https://hobbyking.com/en_us/trackstar-multi-function-smart-program-box.html)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ESC_programmer_schema.jpg)
+
+Software used for control is TU USB Link V2.06 
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ESC%20Programmer%20USB%20sw.PNG)
+
+Controller 
 
 The operation to perform are set the motor with Forward PWM, neutral Backward PWM with ESC_And_Encoder.ino
-This can be set via proper command in the terminal via send (rember to set the correct BAUD rate (57600) and the terminal: _Both BL & CR_ [Terminal](https://drive.google.com/open?id=1BWp91c2mE7j-fUQJ5ly4EtREHF07z6Gw)
+This can be set via proper command in the terminal via send (rember to set the correct BAUD rate (57600) and the terminal: _Both BL & CR_ 
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ESC_controller_1.png)
 
 > _Connect the ESC, battery and signal line, and then press the switch button for about 3 seconds, the blue LED_
 > _long bright solid, the ESC is into the transmitter calibration mode:_
@@ -40,11 +53,13 @@ This can be set via proper command in the terminal via send (rember to set the c
 
 > Terminal:  _STOP_
 
-**Please Note the motor are reversed, it is possible to calibrate once a time! (check the PWM in the log)**
 
 # IMU
 Before anything else, you would want to connect the IMU to the Teensy board for calibration. Since the calibration process requires you to tilt the IMU in different directions, it would be handy especially for heavier robots to calibrate the IMU before connecting the rest of the components. Connect the IMU to the Teensy board as shown below and remember to mark which side of the IMU will be facing the front. This is to ensure that the IMU's orientation is correct once you mount it in the robot. To calibrate, run the following on the robot computer:
 
+orientation is 
+
+[orientation](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_Orientation.png)
 
 Open a new terminal and run minimal.launch:
 
