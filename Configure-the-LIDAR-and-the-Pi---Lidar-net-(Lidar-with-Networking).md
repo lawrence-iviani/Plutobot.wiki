@@ -21,7 +21,7 @@ In order to setup a static IP, you need to hack a little bit some configuration 
 
 check your network name (normally is eth0 but here the MAC address is used instead) by running ifconfig in a console on the embedded PC
 
-[mac address eth0 pluto PI](https://drive.google.com/open?id=1MnrXcbqzaIh73Q56bZlDQIGj3paAcUR9)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_mac%20address%20eth0%20pluto%20PI.PNG)
 
 You should find something starting for enxb827 ....... the last part is the mac address HW specific.
 
@@ -55,6 +55,8 @@ than Unix so the script could not work) modify the file
 
 Reboot and check the IP is correct.
 
+
+
 ## Lidar
 
 In order to configure the lidar, on a windows machine download from the SICK website the latest version of [SOPAS](https://www.sick.com/de/en/search?text=sopas)
@@ -69,15 +71,15 @@ _Probably you have to adjust your network for the first configuration_
 
 Detection and connection, you should see something like this
 
-[device connection](https://drive.google.com/open?id=1vf9nvT85nagxZpVSv-UjRJ8zJCp_dC0R)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_device%20connection.PNG)
 
 Change the IP to be compatible your LAN
 
-[lidar_net_config](https://drive.google.com/open?id=1XiXySWEb4MpkSKAhYVAjDwLrig2MxQV_)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_lidar_net_config.PNG)
 
 If everything is working at network connection you should be able to ping the Lidar from the PI and if your PC is in the same LAN you can also connect to the sensor
 
-[detection example](https://drive.google.com/open?id=1ifCq4ys8CGX9Q4rb-Ik6e6UReHXeg3e5)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_device%20connection.PNG)
 
 
 # ROS Environment
