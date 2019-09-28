@@ -90,12 +90,12 @@ There is a normal resistance to move, this is used to set the parameter
 
 `#define PWM_POSITIVE_MIN_THRESHOLD 16	 	  // The minimum threshold for pwm in brushless control, it maps the 0 to PWM_POSITIVE_MIN_THRESHOLD. An offset for the 0 to PWM MAX`
 
-  `#define PWM_NEGATIVE_MIN_THRESHOLD -55// -41 //-45  	  // The minimum threshold for pwm in brushless control. it maps the 0 to PWM_NEGATIVE_MIN_THRESHOLD. An offset for the 0 to PWM MIN`
+  `#define PWM_NEGATIVE_MIN_THRESHOLD -55//  	  // The minimum threshold for pwm in brushless control. it maps the 0 to PWM_NEGATIVE_MIN_THRESHOLD. An offset for the 0 to PWM MIN`
 
 in [teensy/firmware/lib/config/lino_base_config.h](https://github.com/lawrence-iviani/Plutobot/blob/master/teensy/firmware/lib/config/lino_base_config.h)
 
 Forward
-![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/FWD_Left_0.2ms.PNG)
+![RPM_median_3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/FWD_Left%200.2ms.PNG)
 
 Rotatin
 ![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ROT_CW_-40.PNG)
