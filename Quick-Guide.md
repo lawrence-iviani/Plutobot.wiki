@@ -66,9 +66,15 @@ Configuration size etc
 
 https://github.com/linorobot/linorobot/wiki/2.-Base-Controller#23-running-the-robot
 
-Spike and video about transmission
+Example of unreliable RPM
 
-**TODO: image about PWM SPIKES**
+![RPM_error_rpm](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_error_rpm.png)
+
+![RPM_error_rpm](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_ no_median_void.png)
+
+a good reading (with the implemented Median filter of length 3 samples)
+
+![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_median_3_bwd.PNG)
 
 ## Sensor Static TF
 
@@ -79,6 +85,15 @@ Spike and video about transmission
 [IMU message definition](https://answers.ros.org/question/200480/imu-message-definition/)
 
 [Calibrate IMU](https://github.com/lawrence-iviani/Plutobot/wiki/BASE-CONTROL,-Configure-ESC-,-IMU-and-Tuning-PID-controller-for-the-base#imu)
+
+Normal IMU direction (is pointed to the top)
+![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/IMU_normal_position.PNG)
+
+IMU left side
+Bot on onde side IMU direction 
+![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/IMU_left_side.PNG)
+
+
 
 
 ## PID Configuration and Min/Max threshold PWM
@@ -95,13 +110,53 @@ TODO: image about minimum threshold PWM
 
 Quick check, rotate 360 degrees and move one meter
 
+Example of wrong positioning
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ODOM_wrong_1.PNG)
+
+It should be possible to make a complete loop
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_LINEAR_DISTANCE_end.png)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_LINEAR_DISTANCE_start.png)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_ODOM_PATH.png)
 
 
 ## Laser
 
 [See Lidar page Configuration](https://github.com/lawrence-iviani/Plutobot/wiki/Configure-the-LIDAR-and-the-Pi---Lidar-net-(Lidar-with-Networking))
 
+**Check the encoder readings**
+
+Next, check if the encoder readings are correct from the terminal where you ran minimal.launch. All encoder readings must increase as you drive forward, and decrease as you drive in reverse.
+
+![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_encoder.png)
+
+to activate, enable the debug level, on the target bot 
+
+`rosservice call /rosserial_lino/set_logger_level "{logger: rosout, level: debug}"`
+
+NOTE, this won't work if the flag DEBUG is not enabled see [firmware.ino](https://github.com/lawrence-iviani/Plutobot/blob/master/teensy/firmware/src/firmware.ino)
+
 ## SLAM Test
+
+Normal SLAM
+
+After acquiring a map see howto
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/slam_1.png)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_example_1.png)
+
+With very wrong positioning
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong1.PNG)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong3.PNG)
+
+Acceptable
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong2.PNG) 
+
 
 ## Navigation Test
 
