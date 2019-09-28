@@ -7,20 +7,18 @@ We assume you have a working bot.
 
 Connect via SSH and run the follow files or service
 
-minimal: 
+### minimal: 
 
 `roslaunch plutobot minimal`
-
 OR
-
 `rosservice call /check_pluto_node minimal`
 
 
-bringup:
+### bringup:
 
-slam:
+### slam:
 
-navigation:
+### navigation:
 
 ## WebApp
 
