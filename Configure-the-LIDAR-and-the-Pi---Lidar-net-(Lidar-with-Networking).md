@@ -55,7 +55,9 @@ than Unix so the script could not work) modify the file
 
 Reboot and check the IP is correct.
 
+After you have start a bringup node you should see the lidar connected
 
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/lidar%20connection%20netstat.PNG)
 
 ## Lidar
 
