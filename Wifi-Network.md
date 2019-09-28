@@ -46,6 +46,9 @@ So in this case robot-ip would be 10.42.0.1
 
 > `source ~/.bashrc`
 
+Example of network config 
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_mac%20address%20eth0%20pluto%20PI.PNG)
 
 **Development computer:**
 
@@ -54,6 +57,7 @@ So in this case robot-ip would be 10.42.0.1
 > `echo "export ROS_HOSTNAME=<devcom-ip>" >> ~/.bashrc`
 
 > `source ~/.bashrc`
+
 
 
 **Take note that once the ip-address of the machine has changed, you need to reconfigure your ROS_MASTER_URI and ROS_HOSTNAME again.**
