@@ -103,6 +103,13 @@ Next, check if the encoder readings are correct from the terminal where you ran 
 
 ![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_encoder.png)
 
+to activate, enable the debug level, on the target bot 
+
+
+`rosservice call /rosserial_lino/set_logger_level "{logger: rosout, level: debug}"`
+
+NOTE, this won't work if the flag DEBUG is not enabled see [firmware.ino](https://github.com/lawrence-iviani/Plutobot/blob/master/teensy/firmware/src/firmware.ino)
+
 # PID Tuning
 
 In order to maintain the speed sent by navigation stack, your PID controller has to be tuned properly. You can use lino_pid to tune your PID constants.
@@ -166,10 +173,20 @@ Upload the updated PID constants to the Teensy board:
 > `platformio run --target upload`
 
 
+ODOM
+
+Once everything is set, you should be able to move 1mt and 360 deg
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_LINEAR_DISTANCE_end.png)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_LINEAR_DISTANCE_start.png)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_ODOM_PATH.png)
+
 # TROUBLESHOOTING
 
 Wrong positioning rpm reading? Check connection and counting
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/HW_RPM_sensor_pinout_roar8513_2015.jpg)
 
-
+No 
