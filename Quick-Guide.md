@@ -82,6 +82,14 @@ a good reading (with the implemented Median filter of length 3 samples)
 
 ![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_median_3_bwd.PNG)
 
+## RPM and PWM
+
+Forward
+![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/FWD Left 0.2ms.PNG)
+
+Rotatin
+![RPM_median_ 3_ bwd](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ROT CW -40.PNG)
+
 ## Sensor Static TF
 
 [ROS Coordinate frames](https://www.ros.org/reps/rep-0105.html)
@@ -114,18 +122,23 @@ TODO: image about minimum threshold PWM
 
 [Original Odometry Page Linobot](https://github.com/linorobot/linorobot/wiki/3.-Odometry)
 
-Quick check, rotate 360 degrees and move one meter
 
 Example of wrong positioning
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ODOM_wrong_1.PNG)
 
-It should be possible to make a complete loop
 
+Quick check, rotate 360 degrees and move for example one meter (check the grid distance in 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_LINEAR_DISTANCE_end.png)
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_LINEAR_DISTANCE_start.png)
 
+Be sure your grid is set to the proper value
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/grid_1mt.PNG)
+
+
+It should be possible to make a complete loop
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_ODOM_PATH.png)
 
 
