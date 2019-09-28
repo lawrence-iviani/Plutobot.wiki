@@ -81,7 +81,7 @@ Change the IP to be compatible your LAN
 
 If everything is working at network connection you should be able to ping the Lidar from the PI and if your PC is in the same LAN you can also connect to the sensor
 
-![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_device%20connection.PNG)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_detection%20example.PNG)
 
 
 # ROS Environment
