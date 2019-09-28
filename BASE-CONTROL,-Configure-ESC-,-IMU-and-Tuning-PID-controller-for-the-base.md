@@ -183,10 +183,10 @@ Once everything is set, you should be able to move 1mt and 360 deg
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CHECK_ODOM_PATH.png)
 
-# TROUBLESHOOTING
+# RPM Encoder
 
 Wrong positioning rpm reading? Check connection and counting
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/HW_RPM_sensor_pinout_roar8513_2015.jpg)
 
-No 
+
