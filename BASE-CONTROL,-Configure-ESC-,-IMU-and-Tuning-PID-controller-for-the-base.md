@@ -2,7 +2,6 @@ Free inspired and copied contents from:
 https://github.com/linorobot/linorobot/wiki/2.-Base-Controller 
 
 
-
 # Calibrate ESC
 Using a test app  it is possible to connect directly the ESC and set the PWM.
 In pluto_ws/src/plutobot/teensy/firmware/lib/encoder/ESC_And_Encoder_Test run
@@ -124,7 +123,6 @@ On your development computer, every command in a new terminal:
 
 
 Run teleop_twist_keyboard:
-
 
 > `rosrun teleop_twist_keyboard teleop_twist_keyboard.py`
 
