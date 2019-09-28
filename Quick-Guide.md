@@ -152,10 +152,11 @@ With very wrong positioning
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong1.PNG)
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong3.PNG)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong2.PNG) 
 
 Acceptable
 
-![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/map_wrong2.PNG) 
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/house1.PNG) 
 
 
 ## Navigation Test
