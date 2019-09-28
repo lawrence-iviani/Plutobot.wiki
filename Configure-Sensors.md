@@ -23,3 +23,5 @@ Confirm if the uDev rules worked:
 > `ls /dev/linolidar`
 
 If the serial ports cannot be detected, restart the robot's computer and check again. Take note that freshly shipped Teensy boards has to be be programmed once before you can see its ports. Proceed to Base Controller to upload the firmware.
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_udev.png)
