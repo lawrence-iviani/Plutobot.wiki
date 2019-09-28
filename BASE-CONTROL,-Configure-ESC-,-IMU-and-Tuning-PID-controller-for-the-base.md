@@ -95,7 +95,7 @@ Follow the instructions on the terminal to move the robot.
 
 **Please note the actual IMU sensor is mounted with 90 deg of rotation, the transformation is applied directly in the code**
 
-![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/IMU_with_directions.png)
+![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/IMU_with_directions.jpg)
 
 **Check the encoder readings**
 
