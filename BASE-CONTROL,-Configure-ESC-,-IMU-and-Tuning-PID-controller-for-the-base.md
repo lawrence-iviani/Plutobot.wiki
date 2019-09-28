@@ -18,8 +18,6 @@ Note the 25.5T windings per coil
 
 [https://hobbyking.com/en_us/trackstar-1-10th-brushless-sensored-motor-v2-25-5t-for-f1.html?___store=en_us](Trackstar 1/10th Brushless Sensored Motor V2 25.5T for F1 )
 
-ESC Programmer
-
 [ESC Programmer](https://hobbyking.com/en_us/trackstar-multi-function-smart-program-box.html)
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ESC_programmer_schema.jpg)
@@ -27,6 +25,8 @@ ESC Programmer
 Software used for control is TU USB Link V2.06 
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ESC%20Programmer%20USB%20sw.PNG)
+
+Here you can find the latest configuration for the programmer [https://github.com/lawrence-iviani/Plutobot_docs/blob/master/ESC%20config/Basic_with_breaking.esc](Basic_with_breaking)
 
 Controller 
 
@@ -57,9 +57,9 @@ This can be set via proper command in the terminal via send (rember to set the c
 # IMU
 Before anything else, you would want to connect the IMU to the Teensy board for calibration. Since the calibration process requires you to tilt the IMU in different directions, it would be handy especially for heavier robots to calibrate the IMU before connecting the rest of the components. Connect the IMU to the Teensy board as shown below and remember to mark which side of the IMU will be facing the front. This is to ensure that the IMU's orientation is correct once you mount it in the robot. To calibrate, run the following on the robot computer:
 
-orientation is 
+orientation in general also if you have changed your design in  a mecanum drive robot take note of the roller’s orientation below:
 
-[orientation](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_Orientation.png)
+![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_Orientation.png)
 
 Open a new terminal and run minimal.launch:
 
@@ -83,10 +83,6 @@ Follow the instructions on the terminal until the calibration process is done. I
 
 Now check if the wheels’ direction is correct. Lift the robot off the ground so the wheels can move freely.
 
-If you’re building a mecanum drive robot take note of the roller’s orientation below:
-
-![base direction](https://raw.githubusercontent.com/linorobot/lino_docs/master/imgs/wiki/2-5.png)
-
 On your robot's computer, run the launch file to start ROS and rosserial_python:
 
 `> roslaunch plutobot minimal.launch`
@@ -97,12 +93,15 @@ On your development computer, run teleop_twist_keyboard:
 
 Follow the instructions on the terminal to move the robot.
 
+**Please note the actual IMU sensor is mounted with 90 deg of rotation, the transformation is applied directly in the code**
 
+![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/IMU_with_directions.png)
 
 **Check the encoder readings**
 
 Next, check if the encoder readings are correct from the terminal where you ran minimal.launch. All encoder readings must increase as you drive forward, and decrease as you drive in reverse.
 
+![base direction](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_encoder.png)
 
 # PID Tuning
 
@@ -111,7 +110,6 @@ In order to maintain the speed sent by navigation stack, your PID controller has
 On your robot’s computer, open a new terminal:
 
 Run minimal.launch:
-
 
 > `roslaunch plutobot  minimal_with_PID.launch`
 
@@ -136,7 +134,7 @@ To visualize the on your  development computer  Open rqt:
 
 Once the dashboard is open, import the .perspective file by clicking Perspective > Import and choose lino_pid.perspective from lino_pid package: ~/catkin_ws/src/lino_pid/lino_pid.perspective.
 
-![PID Graph](https://raw.githubusercontent.com/linorobot/lino_docs/master/imgs/wiki/2-6.png)
+![PID Graph](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/CONFIG_PID_1.png)
 
 Click pid_configure under Dynamic Reconfigure window and slide the parameters at the bottom right window to tune your PID constants. Drive the robot and see the results from the graph.
 
@@ -166,3 +164,12 @@ Upload the updated PID constants to the Teensy board:
 > `roscd plutobot/teensy/firmware`
 
 > `platformio run --target upload`
+
+
+# TROUBLESHOOTING
+
+Wrong positioning rpm reading? Check connection and counting
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/HW_RPM_sensor_pinout_roar8513_2015.jpg)
+
+
