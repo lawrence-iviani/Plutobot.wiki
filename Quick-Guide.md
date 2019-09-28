@@ -16,9 +16,21 @@ OR
 
 ### bringup:
 
+`roslaunch plutobot bringup`
+OR
+`rosservice call /check_pluto_node bringup`
+
 ### slam:
 
+`roslaunch plutobot slam`
+OR
+`rosservice call /check_pluto_node slam`
+
 ### navigation:
+
+`roslaunch plutobot navigation`
+OR
+`rosservice call /check_pluto_node navigation`
 
 ## WebApp
 
