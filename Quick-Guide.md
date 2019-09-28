@@ -5,7 +5,16 @@ We assume you have a working bot.
 
 ## Launch file
 
-minimal:
+Connect via SSH and run the follow files or service
+
+minimal: 
+
+`roslaunch plutobot minimal`
+
+OR
+
+`rosservice call /check_pluto_node minimal`
+
 
 bringup:
 
@@ -21,7 +30,17 @@ navigation:
 
 ## Wifi
 
-[no name server](https://en.wikipedia.org/wiki/Resolv.conf)
+* I can't connect to the robot
+
+Check the wifi and connect via windows
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/TS_wifi.PNG)
+
+Execute an ssh to the device or connect with the web browser to (e.g http://10.42.0.1 )
+
+* If you are not able to resolv a name and your network is configure check the [ name server](https://en.wikipedia.org/wiki/Resolv.conf)
+
+
 
 ## lino_base configuration
 
@@ -63,6 +82,10 @@ TODO: image about minimum threshold PWM
 ## Odometry
 
 [Original Odometry Page Linobot](https://github.com/linorobot/linorobot/wiki/3.-Odometry)
+
+Quick check, rotate 360 degrees and move one meter
+
+
 
 ## Laser
 
