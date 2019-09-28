@@ -31,6 +31,9 @@ These are the original page from Linobot, there are no differences from the oper
 3.2 Refer to original page https://github.com/linorobot/linorobot/wiki/7.-Autonomous-Navigation
 
 # Web GUI
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/main%20webapp.PNG)
+
 4.1 https://github.com/lawrence-iviani/Plutobot/wiki/Add-Rosbridge,-enabling-a-websocket
 
 4.2 https://github.com/lawrence-iviani/Plutobot/wiki/Starting-ROS-services
