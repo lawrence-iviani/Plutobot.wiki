@@ -3,9 +3,15 @@
 This guide is more a resume on ROS command
 We assume you have a working bot.
 
+## Run the virtual machine
+
+[VM](https://github.com/lawrence-iviani/Plutobot/wiki/Installation#virtual-box-image)
+
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/running_VM.PNG)
+
 ## Launch file
 
-Connect via SSH and run the follow files or service
+Connect via SSH to the bot and run the following files or service
 
 ### minimal: 
 
@@ -32,7 +38,7 @@ OR
 OR
 `rosservice call /check_pluto_node navigation`
 
-## WebApp
+**NOTE: slam and navigation cannot run together!**
 
 ## 
 
