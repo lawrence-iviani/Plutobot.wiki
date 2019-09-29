@@ -132,6 +132,9 @@ TODO: image about minimum threshold PWM
 
 [Original Odometry Page Linobot](https://github.com/linorobot/linorobot/wiki/3.-Odometry)
 
+Odometry message, sensor fusion (there is an error in the original page)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ODOM_Sensor_fusion.PNG)
+
 
 Example of wrong positioning
 
