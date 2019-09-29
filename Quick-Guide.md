@@ -47,6 +47,12 @@ OR
 **NOTE: slam and navigation cannot run together!**
 **NOTE: navigation via webapp can be launched but not specific command for navigation are implemented**
 
+## Start and acquiring a map
+Via webapp start the nodes bringup and slam
+
+Navigate the robot with the web interface
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/WebApp_MiniInstructions.PNG)
+
 ## Saving a map
 See [Saving the map](https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map#63-saving-the-map)
 on original linobot
