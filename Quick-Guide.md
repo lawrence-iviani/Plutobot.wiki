@@ -47,8 +47,14 @@ OR
 **NOTE: slam and navigation cannot run together!**
 **NOTE: navigation via webapp can be launched but not specific command for navigation are implemented**
 
+## Saving a map
+See [Saving the map](https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map#63-saving-the-map)
+on original linobot
 
-## 
+## Start a navigation
+See on original linobot [Starting Navigation](https://github.com/linorobot/linorobot/wiki/7.-Autonomous-Navigation)
+
+
 
 # Test/Troubleshooting
 
@@ -67,14 +73,6 @@ Execute an ssh to the device or connect with the web browser to (e.g http://10.4
 ## Node as service
 If some service is unavailable (e.g. check via command top on embedded PC)
 Check [Start a ros service](https://github.com/lawrence-iviani/Plutobot/wiki/Starting-ROS-services#usage)
-
-## Saving a map
-See [Saving the map](https://github.com/linorobot/linorobot/wiki/6.-Creating-a-Map#63-saving-the-map)
-on original linobot
-
-## Start a navigation
-See on original linobot [Starting Navigation](https://github.com/linorobot/linorobot/wiki/7.-Autonomous-Navigation)
-
 
 ## lino_base configuration
 
