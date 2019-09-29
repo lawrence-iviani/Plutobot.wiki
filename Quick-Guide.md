@@ -9,6 +9,12 @@ We assume you have a working bot.
 
 ![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/running_VM.PNG)
 
+### RvizFiles
+
+[Linobot original file rviz](https://github.com/lawrence-iviani/Plutobot/tree/master/rviz)
+
+[Modified file rviz](https://github.com/lawrence-iviani/Plutobot_docs/pluto_rviz)
+
 ## Launch file
 
 Connect via SSH to the bot and run the following files or service
