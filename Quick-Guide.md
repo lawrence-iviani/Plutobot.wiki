@@ -63,7 +63,6 @@ Execute an ssh to the device or connect with the web browser to (e.g http://10.4
 * If you are not able to resolv a name and your network is configure check the [ name server](https://en.wikipedia.org/wiki/Resolv.conf)
 
 
-
 ## lino_base configuration
 
 [Power train parameter, teensy FW](https://github.com/linorobot/linorobot/wiki/2.-Base-Controller#21-uploading-the-firmware)
@@ -80,9 +79,9 @@ https://github.com/linorobot/linorobot/wiki/2.-Base-Controller#23-running-the-ro
 
 Example of unreliable RPM
 
-![RPM_error_rpm](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_error_rpm.png)
+![RPM_error_rpm](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_error_rpm.PNG)
 
-![RPM_error_rpm](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_ no_median_void.png)
+![RPM_error_rpm](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/RPM_%20no_median_void.PNG)
 
 a good reading (with the implemented Median filter of length 3 samples)
 
