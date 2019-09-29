@@ -174,7 +174,7 @@ Upload the updated PID constants to the Teensy board:
 # ODOM
 
 Odometry message, sensor fusion see [Linobot Odometry](https://github.com/linorobot/linorobot/wiki/3.-Odometry)
-![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ODOM_Sensor_fusion.png)
+![](https://github.com/lawrence-iviani/Plutobot_docs/blob/master/imgs/wiki/ODOM_Sensor_fusion.PNG)
 
 Once everything is set, you should be able to move 1mt and 360 deg
 
